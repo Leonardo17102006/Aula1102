@@ -5,5 +5,5 @@ pwd -> "print working directory" Mostra onde você está
 ls -> "list" Lista os arquivos
 mkdir -> "make directory" cria diretório/pasta
 cd -> "change directory" te permite navegar entre os diretórios
-git clone ->
+git clone -> teste teste teste
 
